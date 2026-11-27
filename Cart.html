@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopNow — Shopping Cart</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <h1 class="logo">ShopNow</h1>
+
+        <nav class="main-nav">
+            <a href="Index.html">Home</a>
+            <a href="Products.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="Cart.html">Cart</a>
+        </nav>
+
+        <span id="auth-nav-slot"></span>
+
+    </header>
+
+
+    <!-- SHOPPING CART -->
+    <main>
+
+        <h1>Shopping Cart</h1>
+
+        <!-- CART PRODUCTS -->
+        <div id="cart-items"></div>
+
+
+        <!-- SUBTOTAL -->
+        <h3>
+            Subtotal: AED
+            <span id="subtotal">0.00</span>
+        </h3>
+
+
+        <!-- CHECKOUT BUTTON -->
+        <button id="checkout-btn" type="button">
+            Proceed to Checkout
+        </button>
+
+    </main>
+
+
+    <!-- CORRECT SUPABASE LIBRARY -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+
+    <!-- MAIN JAVASCRIPT -->
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
